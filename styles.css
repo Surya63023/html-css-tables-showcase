@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #f8f8f8;
+  line-height: 1.6;
+  padding: 30px;
+  background-attachment: fixed;
+}
+
+h2 {
+  text-align: center;
+  color: #fff;
+  font-size: 1.8rem;
+  margin: 40px 0 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+th,
+td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+th {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+tr:nth-child(odd) {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+tr:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transition: background 0.3s ease;
+}
+
+td {
+  color: #eaeaea;
+  font-size: 0.95rem;
+}
+
+tfoot td {
+  background: linear-gradient(90deg, #11998e, #38ef7d);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-top: 2px solid #fff;
+}
+
+thead th {
+  border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+table:hover {
+  transform: scale(1.01);
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.2);
+}
+
+td[colspan] {
+  text-align: center;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    display: block;
+  }
+
+  th {
+    display: none;
+  }
+
+  td {
+    position: relative;
+    padding-left: 50%;
+    text-align: left;
+  }
+
+  td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    font-weight: bold;
+    color: #ffd166;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+}
